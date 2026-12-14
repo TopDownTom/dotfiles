@@ -1,5 +1,5 @@
 [Unit]
-Description=Run fixBrokenSymlinks to ensure scripts remain available
+Description=Create symlinks to ensure scripts remain available
 
 [Install]
 WantedBy=graphical.target
@@ -7,4 +7,4 @@ WantedBy=graphical.target
 [Service]
 Environment=DISPLAY=:0
 Type=oneshot
-ExecStart=/usr/local/sbin/fixBrokenScriptSymlinks -v
+ExecStart=/usr/local/sbin/fixSymlinks -f /usr/local/etc/scripts -t /usr/local/sbin
